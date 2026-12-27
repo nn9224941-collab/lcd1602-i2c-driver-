@@ -686,10 +686,8 @@ _Python3_Compiler_REASON_FAILURE:INTERNAL=
 _Python3_Development_REASON_FAILURE:INTERNAL=
 _Python3_EXECUTABLE:INTERNAL=/home/gladios/.espressif/python_env/idf6.2_py3.14_env/bin/python
 //Python3 Properties
-_Python3_INTERPRETER_PROPERTIES:INTERNAL=Python;3;14;8;32;64;<none>;;abi3;/usr/lib/python3.14;/home/gladios/.espressif/python_env/idf6.2_py3.14_env/lib/python3.14;/home/gladios/.espressif/python_env/idf6.2_py3.14_env/lib/python3.14/site-packages;/home/gladios/.espressif/python_env/idf6.2_py3.14_env/lib/python3.14/site-packages
+_Python3_INTERPRETER_PROPERTIES:INTERNAL=Python;3;14;10;32;64;<none>;;abi3;;/usr/lib/python3.14;/home/gladios/.espressif/python_env/idf6.2_py3.14_env/lib/python3.14;/home/gladios/.espressif/python_env/idf6.2_py3.14_env/lib/python3.14/site-packages;/home/gladios/.espressif/python_env/idf6.2_py3.14_env/lib/python3.14/site-packages
 _Python3_INTERPRETER_SIGNATURE:INTERNAL=45801ad1205bdb21f068724b69d3c03c
-//Interpreter reason failure
-_Python3_Interpreter_REASON_FAILURE:INTERNAL=
 //NumPy reason failure
 _Python3_NumPy_REASON_FAILURE:INTERNAL=
 //Test compiler_supports_ftrivial_auto_var_init

@@ -127,6 +127,7 @@
 /home/gladios/esp32dev/gay/build/esp-idf/bt/libbt.a
 /home/gladios/esp32dev/gay/build/esp-idf/esp_driver_spi/libesp_driver_spi.a
 /home/gladios/esp32dev/gay/build/esp-idf/esp_gdbstub/libesp_gdbstub.a
+/home/gladios/esp32dev/components/bt/esp_ble_mesh/lib/lib/esp32/libble_mesh.a
 /home/gladios/esp32dev/gay/build/esp-idf/unity/libunity.a
 /home/gladios/esp32dev/gay/build/esp-idf/cmock/libcmock.a
 /home/gladios/esp32dev/gay/build/esp-idf/unity/libunity.a
